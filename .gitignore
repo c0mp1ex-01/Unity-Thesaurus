@@ -1,0 +1,7 @@
+Temp/
+obj/
+.vs/
+.vscode/
+Logs/
+UserSettings/
+Library/PackageCache/
